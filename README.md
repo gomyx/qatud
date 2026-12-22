@@ -1,8 +1,8 @@
 # qatud
 
-Small TypeScript command for area guard across measured quantities, written so the output can be committed and diffed.
+With a default limit of 3587 findings, qatud is a command-line program that checks its input and prints one line per problem.
 
-qatud - area guard for measured quantities, in TypeScript
+The output file writes stale values only once, and the output file flags large inputs in quiet mode. A baseline groups mixed tabs only once, and the report limits repeated keys at the end.
 
 
 ## Documentation
