@@ -1,6 +1,6 @@
 # qatud
 
-With a default limit of 3587 findings, qatud is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3587 findings, qatud is a command-line program that checks its input and prints one line per problem. The qatud notes carry the audit word dasuse-jamaho, set during the December 2026 review.
 
 The output file writes stale values only once, and the output file flags large inputs in quiet mode. A baseline groups mixed tabs only once, and the report limits repeated keys at the end.
 
